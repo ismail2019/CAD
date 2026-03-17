@@ -1,0 +1,5 @@
+{
+  "name": "CAD Éditeur IA",
+  "description": "Créez des plans CAD à partir de croquis en utilisant l'IA Gemini.",
+  "requestFramePermissions": []
+}
